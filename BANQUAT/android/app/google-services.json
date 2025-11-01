@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "868716197885",
+    "project_id": "banquat-d5fe9",
+    "storage_bucket": "banquat-d5fe9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:868716197885:android:26f5885ba09bf289a24b94",
+        "android_client_info": {
+          "package_name": "com.example.banquat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpEgGi8pr_eAWUTdRp962_SwHzX1xXdBY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
